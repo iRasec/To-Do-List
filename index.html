@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>To Do List - Luan Costa</title>
+    <meta name="description" content="Aplicação de lista de tarefas simples e funcional">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✅</text></svg>">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main>
+        <div class="todo-container">
+            <h1 class="todo-title">📝 Minha Lista de Tarefas</h1>
+            
+            <button class="botao">+ Nova Tarefa</button>
+            
+            <!-- Formulário para adicionar nova tarefa -->
+            <div class="task-form">
+                <input type="text" class="task-input" placeholder="Digite sua nova tarefa..." maxlength="200">
+                <div class="task-buttons">
+                    <button class="btn-save">Salvar</button>
+                    <button class="btn-cancel">Cancelar</button>
+                </div>
+            </div>
+            
+            <!-- Lista de tarefas -->
+            <div class="tasks-list">
+                <!-- As tarefas serão inseridas aqui via JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2025 Luan Costa. Todos os direitos reservados.
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
