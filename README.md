@@ -81,7 +81,7 @@ Sistema de notificações temporárias para feedback das ações do usuário.
 ## 👨‍💻 Desenvolvedor
 
 **Luan Costa**
-- Portfolio: [luancosta.dev]
+- Portfolio: [https://luancosta.dev/]
 - LinkedIn: [https://www.linkedin.com/in/luanrasec/]
 - GitHub: [https://github.com/iRasec]
 
